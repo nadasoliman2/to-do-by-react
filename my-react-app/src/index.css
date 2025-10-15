@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@layer base{
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Arial Black', sans-serif;
+    font-weight: bold;
+  }
+  h1{
+    font-size: 2em;
+  }
+    h2{
+    font-size: 1.5em;
+  }
+    h3{
+    font-size: 1.17em;
+  }
+    h4{
+    font-size: 1em;
+  }
+    h5{
+    font-size: 0.83em;
+  }
+    h6{
+    font-size: 0.75em;
+    }
+}
+@layer components{
+  .container{
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+}
+.row{
+  @apply flex flex-wrap
+}
